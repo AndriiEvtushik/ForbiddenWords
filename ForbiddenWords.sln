@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36930.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ForbiddenWords", "ForbiddenWords\ForbiddenWords.csproj", "{3E77B2A3-66C9-45B2-B9DB-2840E012C1A1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E77B2A3-66C9-45B2-B9DB-2840E012C1A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E77B2A3-66C9-45B2-B9DB-2840E012C1A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E77B2A3-66C9-45B2-B9DB-2840E012C1A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E77B2A3-66C9-45B2-B9DB-2840E012C1A1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FEFADECD-F4F5-45D1-887D-80547D580FF1}
+	EndGlobalSection
+EndGlobal
